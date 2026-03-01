@@ -1,0 +1,7 @@
+   animal   name  values
+     animal2     Dolly     30
+     Dog     name1     20
+     animal3     Erin      12
+     Cat     Kelly     56
+     Parrot  name2     76
+     animal1    Odie      47
